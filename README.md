@@ -2,9 +2,10 @@
 
 New icon for the KOReader app on PocketBook devices that fits the style of the current PocketBook OS.
 
-**Only tested on the following devices (Firmware 6.8.xxxx and 6.10.xxxx):**
+**Only tested (more or less) on the following devices (Firmware 6.8.xxxx and 6.10.xxxx):**
 - Era Color (icons should fit the normal Era too)
 - Verse Pro (icons should fit the Verse Pro Color too)
+- Verse (icons should fit the Verse Light too)
 
 If you have a different PocketBook device and none of the icons above fit perfectly contact me.
 
